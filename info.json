@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "2a585312fab0b9079ffb68fca1afb3599d3cd492",
+    "author": "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+    "time": "2026-12-14T14:20:45Z",
+    "files": 1,
+    "merge": false,
+    "message": "Update docs with pkgdev\n"
+  },
+  "repo": "https://github.com/ropensci/cffr",
+  "pkg": "cffr",
+  "time": "2026-12-14T16:57:13Z"
+}
